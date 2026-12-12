@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ARMARIA — Tu clóset en la palma de tu mano · Descarga para Android</title>
+<meta name="description" content="ARMARIA: tu clóset digital con una foto por prenda, tu look del día según el clima de Lima, probador con tu foto y las mejores ofertas de moda del Perú. Descarga gratis para Android.">
+<meta property="og:title" content="ARMARIA — Tu clóset en la palma de tu mano">
+<meta property="og:description" content="Clóset digital, look del día y ofertas de moda en Perú. Gratis para Android.">
+<meta property="og:image" content="img/s_hoy_look.jpg">
+<meta name="theme-color" content="#15121A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15121A;--ivory:#FBF8F3;--paper:#FFFFFF;--sand:#EFE6DC;--blush:#F3E1DE;--gold:#B8945A;--gold2:#D9B97E;--soft:#7A7280;--line:rgba(21,18,26,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--ivory);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+/* Hero */
+.hero{position:relative;background:radial-gradient(120% 90% at 85% 10%,#3A2A2E 0%,#15121A 62%);color:var(--ivory);overflow:hidden;padding:28px 0 90px}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;letter-spacing:.42em;font-size:15px;font-weight:600}
+.mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#2A2228,#0E0C11);border:1px solid rgba(217,185,126,.45);font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold2);letter-spacing:0}
+.nav a.small{font-size:13px;color:#CFC7D1;text-decoration:none;border:1px solid rgba(255,255,255,.18);padding:9px 14px;border-radius:999px}
+.orb{position:absolute;border-radius:50%;filter:blur(.3px);animation:float 9s ease-in-out infinite}
+.orb.a{width:340px;height:340px;right:-90px;top:-110px;background:radial-gradient(circle at 30% 30%,#F3E1DE,#B8945A 70%);opacity:.85}
+.orb.b{width:120px;height:120px;left:6%;bottom:40px;background:radial-gradient(circle at 30% 30%,#fff,#D9B97E 70%);opacity:.35;animation-delay:-3s}
+.orb.c{width:60px;height:60px;right:38%;top:120px;background:radial-gradient(circle at 30% 30%,#fff,#B8945A 75%);opacity:.5;animation-delay:-6s}
+@keyframes float{50%{transform:translateY(-18px)}}
+.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;margin-top:56px;position:relative;z-index:2}
+.kicker{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(46px,7vw,82px);line-height:.98;margin:16px 0 18px}
+h1 em{color:var(--gold2)}
+.lead{font-size:18px;line-height:1.6;color:#D8D1DA;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;border-radius:999px;padding:18px 28px;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn.gold{background:linear-gradient(135deg,#C9A468,#8A6A35);color:#fff;box-shadow:0 18px 40px -12px rgba(184,148,90,.7)}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 24px 50px -12px rgba(184,148,90,.85)}
+.btn svg{width:22px;height:22px}
+.meta{font-size:13px;color:#A99FAD;line-height:1.5}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badge{font-size:12.5px;color:#E9E2EA;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:8px 13px;border-radius:999px}
+/* Phones */
+.stage{position:relative;height:560px;perspective:1400px}
+.phone{position:absolute;width:250px;height:530px;border-radius:40px;background:#0E0C11;padding:10px;box-shadow:0 40px 80px -20px rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.08);transform-style:preserve-3d;transition:transform .6s}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:31px;display:block}
+.phone.p1{left:50%;top:10px;margin-left:-125px;transform:rotateY(-14deg) rotateX(6deg);z-index:3;animation:sway 8s ease-in-out infinite}
+.phone.p2{left:4%;top:60px;transform:rotateY(24deg) scale(.86);opacity:.9;z-index:2}
+.phone.p3{right:2%;top:60px;transform:rotateY(-30deg) scale(.86);opacity:.9;z-index:1}
+@keyframes sway{50%{transform:rotateY(-6deg) rotateX(3deg) translateY(-10px)}}
+/* Sections */
+section{padding:84px 0}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.6vw,52px);line-height:1.05}
+.h2 em{color:var(--gold)}
+.sub{color:var(--soft);font-size:17px;line-height:1.6;margin-top:12px;max-width:640px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 20px 40px -28px rgba(21,18,26,.35);transition:transform .35s}
+.card:hover{transform:translateY(-6px) rotateX(3deg)}
+.ico{width:46px;height:46px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:22px;margin-bottom:16px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{color:var(--soft);font-size:14.5px;line-height:1.55}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px;counter-reset:s}
+.step{background:linear-gradient(160deg,#fff,#F7F1EA);border:1px solid var(--line);border-radius:28px;padding:28px;position:relative}
+.step:before{counter-increment:s;content:counter(s);font-family:'Cormorant Garamond',serif;font-size:58px;color:var(--gold);line-height:1;display:block;margin-bottom:8px}
+.step h3{font-size:17px;margin-bottom:8px}.step p{color:var(--soft);font-size:14.5px;line-height:1.6}
+.dark{background:var(--ink);color:var(--ivory)}
+.dark .sub{color:#B9B0BC}
+.qrbox{display:flex;gap:28px;align-items:center;margin-top:34px;flex-wrap:wrap}
+.qrbox img{width:150px;height:150px;border-radius:18px;background:var(--ivory);padding:8px}
+.faq{margin-top:30px;display:grid;gap:12px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px 22px}
+summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';float:right;color:var(--gold);font-size:20px;line-height:1}
+details[open] summary:after{content:'–'}
+details p{color:var(--soft);line-height:1.6;margin-top:10px;font-size:15px}
+footer{padding:40px 0 60px;color:var(--soft);font-size:13.5px;line-height:1.7;border-top:1px solid var(--line)}
+footer a{color:var(--ink)}
+.sticky{display:none}
+@media (max-width:900px){
+ .grid{grid-template-columns:1fr;margin-top:34px}
+ .stage{height:470px;margin-top:10px}
+ .phone{width:210px;height:450px}.phone.p1{margin-left:-105px}
+ .feats{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}
+ .sticky{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:20;justify-content:center}
+ .sticky .btn{width:100%;justify-content:center}
+ footer{padding-bottom:110px}
+}
+@media (max-width:520px){.feats{grid-template-columns:1fr}.phone.p2,.phone.p3{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="logo"><span class="mark">A</span>ARMARIA</div>
+      <a class="small" href="#instalar">Cómo instalar</a>
+    </nav>
+    <div class="grid">
+      <div>
+        <div class="kicker">Gratis · Para Android</div>
+        <h1>Todo tu clóset.<br><em>En la palma</em> de tu mano.</h1>
+        <p class="lead">Una foto por prenda y ARMARIA te arma el look del día según a dónde vas y el clima de Lima. Pruébate la ropa con tu foto y descubre las mejores ofertas de moda del Perú, actualizadas cada 2 días.</p>
+        <div class="cta">
+          <a class="btn gold dl" href="https://github.com/gamechill0002-stack/armaria-ofertas/releases/latest/download/ARMARIA.apk">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22A11.4 11.4 0 0012 8.1c-1.77 0-3.43.38-4.92 1.04L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+            Descargar para Android
+          </a>
+          <div class="meta"><span id="ver">Última versión</span><br>Android 7 o superior · ~70 MB</div>
+        </div>
+        <div class="badges"><span class="badge">Sin cuenta ni contraseña</span><span class="badge">Tus fotos se quedan en tu celular</span><span class="badge">Sin anuncios</span></div>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="phone p2"><img src="img/s_closet.jpg" alt=""></div>
+        <div class="phone p3"><img src="img/s_probador.jpg" alt=""></div>
+        <div class="phone p1"><img src="img/s_hoy_look.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker" style="color:var(--gold)">Lo que hace</div>
+    <h2 class="h2">Vestirte bien, <em>sin pensarlo tanto</em></h2>
+    <p class="sub">Pensada para la mujer peruana: tu agenda real, el clima de Lima y las tiendas donde de verdad compras.</p>
+    <div class="feats">
+      <div class="card"><div class="ico">✦</div><h3>Tu clóset con una foto</h3><p>Fotografía cada prenda una vez. Tipo, color y ocasión, y listo: todo tu clóset en tiempo real.</p></div>
+      <div class="card"><div class="ico">☀</div><h3>Look del día</h3><p>Elige a dónde vas y cómo te quieres sentir. ARMARIA combina tus prendas según el clima de Lima.</p></div>
+      <div class="card"><div class="ico">◐</div><h3>Probador con tu foto</h3><p>Sube una foto de cuerpo entero y arrastra tus prendas encima para ver cómo te quedan.</p></div>
+      <div class="card"><div class="ico">%</div><h3>Ofertas de moda</h3><p>Lo mejor en promoción de Saga Falabella, Ripley, H&amp;M y más, actualizado cada 2 días.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="instalar" style="padding-top:20px">
+  <div class="wrap">
+    <div class="kicker" style="color:var(--gold)">Instalación</div>
+    <h2 class="h2">Instálala en <em>3 pasos</em></h2>
+    <p class="sub">ARMARIA aún no está en Play Store, así que se instala desde aquí. Es normal que Android te pida permiso la primera vez.</p>
+    <div class="steps">
+      <div class="step"><h3>Descarga el archivo</h3><p>Toca <b>Descargar para Android</b>. Si Chrome pregunta, elige <b>Descargar de todos modos</b>.</p></div>
+      <div class="step"><h3>Permite la instalación</h3><p>Abre el archivo <b>ARMARIA.apk</b>. Si aparece “Por tu seguridad…”, toca <b>Configuración</b> y activa <b>Permitir de esta fuente</b>. Luego vuelve atrás.</p></div>
+      <div class="step"><h3>Instala y disfruta</h3><p>Toca <b>Instalar</b>. Si Play Protect muestra un aviso, toca <b>Más detalles → Instalar de todos modos</b>. ¡Listo!</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2 class="h2">¿Estás en la computadora?</h2>
+    <p class="sub">Escanea este código con la cámara de tu celular Android y descarga ARMARIA ahí.</p>
+    <div class="qrbox"><img src="img/qr.png" alt="Código QR para abrir esta página en el celular"><p class="sub" style="margin:0;max-width:420px">Cuando salga una versión nueva, la app te avisará con un botón <b>Actualizar</b>. Tu clóset se mantiene.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="h2">Preguntas <em>frecuentes</em></h2>
+    <div class="faq">
+      <details><summary>¿Por qué Android dice “origen desconocido”?</summary><p>Porque la app no viene de Play Store. Es el aviso normal para cualquier app que se instala desde una web. Descarga ARMARIA solo desde esta página oficial.</p></details>
+      <details><summary>¿Es gratis?</summary><p>Sí. Esta versión de prueba es gratuita y no tiene anuncios.</p></details>
+      <details><summary>¿Qué pasa con mis fotos?</summary><p>En esta versión tus fotos y tu clóset se guardan solo en tu celular. No te pedimos cuenta, correo ni contraseña.</p></details>
+      <details><summary>¿Las ofertas las vende ARMARIA?</summary><p>No. ARMARIA reúne prendas en promoción publicadas en la web de cada tienda y te lleva a su página. El precio y el stock pueden cambiar: confirma siempre en la tienda.</p></details>
+      <details><summary>¿Y si tengo iPhone?</summary><p>Por ahora ARMARIA es solo para Android. Pronto más novedades.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="color:var(--ink);margin-bottom:12px"><span class="mark">A</span>ARMARIA</div>
+    <p>© 2026 ARMARIA · Lima, Perú · <a href="privacidad.html">Privacidad</a> · Contacto: <a href="mailto:gamechill0002@gmail.com">gamechill0002@gmail.com</a></p>
+    <p>ARMARIA no está afiliada a las tiendas ni marcas que aparecen en la sección de ofertas. Los nombres de las tiendas se usan solo para identificar dónde está cada oferta.</p>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn gold dl" href="https://github.com/gamechill0002-stack/armaria-ofertas/releases/latest/download/ARMARIA.apk">Descargar para Android</a></div>
+
+<script>
+fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{
+  document.getElementById('ver').textContent='Versión '+v.version+' · '+v.date;
+}).catch(()=>{});
+</script>
+</body>
+</html>

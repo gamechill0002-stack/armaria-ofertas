@@ -1,0 +1,24 @@
+name: Ofertas cada 2 dias
+on:
+  schedule:
+    - cron: '17 11 */2 * *'   # 6:17 a. m. hora de Lima, cada 2 días
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ofertas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests
+      - run: python robot.py
+      - name: Publicar ofertas.json
+        run: |
+          git config user.name "armaria-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add ofertas.json
+          git diff --cached --quiet || git commit -m "Ofertas $(date -u +%F)"
+          git push

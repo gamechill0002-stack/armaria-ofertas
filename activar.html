@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activar ARMARIA Privé</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Manrope,system-ui,sans-serif;background:radial-gradient(120% 90% at 85% 0%,#3A2A2E,#15121A 60%);color:#F7F3EE;display:flex;align-items:center;justify-content:center;padding:24px}
+.c{max-width:440px;width:100%;text-align:center}
+.e{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;background:radial-gradient(circle at 30% 30%,#F3E1DE,#B8945A 70%);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:30px;color:#15121A}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:42px;line-height:1.05;margin:0 0 10px}h1 em{color:#D9B97E}
+p{color:#D8D1DA;line-height:1.55;margin:0 0 18px}
+a.b,button{display:block;width:100%;font:inherit;font-weight:700;font-size:17px;border:0;border-radius:999px;padding:16px;margin-top:12px;cursor:pointer;text-decoration:none}
+a.b{background:linear-gradient(135deg,#C9A468,#8A6A35);color:#fff}
+button{background:transparent;color:#F7F3EE;border:1px solid rgba(255,255,255,.25)}
+textarea{width:100%;margin-top:14px;border-radius:16px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#F7F3EE;font:13px ui-monospace,monospace;padding:12px;min-height:90px;word-break:break-all}
+small{display:block;color:#A79FAA;margin-top:18px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="e">A</div>
+  <h1>Activa tu <em>Privé</em></h1>
+  <p id="t">Toca el botón para abrir ARMARIA y activar tu plan.</p>
+  <a class="b" id="open" href="#">Abrir en ARMARIA</a>
+  <button id="copy">Copiar mi código</button>
+  <textarea id="code" readonly></textarea>
+  <small>Si la app no se abre, copia el código y pégalo en ARMARIA → Perfil → Hazte Privé.<br>¿No tienes la app? <a href="./" style="color:#D9B97E">Descárgala aquí</a>.</small>
+</div>
+<script>
+{
+  const h = decodeURIComponent(location.hash.replace(/^#(c=)?/, ''));
+  const code = (h.match(/ARM1\.[A-Za-z0-9\-_]+\.[A-Za-z0-9\-_]+/) || [''])[0];
+  const ta = document.getElementById('code');
+  ta.value = code;
+  if (!code) {
+    document.getElementById('t').textContent = 'Este enlace no trae un código. Revisa el mensaje que te enviamos.';
+    document.getElementById('open').style.display = 'none';
+  } else {
+    const url = 'armaria://activar?c=' + encodeURIComponent(code);
+    document.getElementById('open').href = url;
+    setTimeout(() => { location.href = url; }, 400);
+  }
+  document.getElementById('copy').onclick = async (e) => {
+    ta.select();
+    try { await navigator.clipboard.writeText(ta.value); } catch (_) { try { document.execCommand('copy'); } catch (__) {} }
+    e.target.textContent = '¡Código copiado!';
+  };
+}
+</script>
+</body>
+</html>

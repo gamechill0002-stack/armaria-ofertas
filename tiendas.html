@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ARMARIA para tiendas de ropa · Programa Tiendas Aliadas</title>
+<meta name="description" content="Regala a tus clientas 1 mes de ARMARIA, el clóset digital hecho en Perú, con tu marca dentro de la app. S/ 149 el primer mes, solo en diciembre.">
+<meta property="og:title" content="ARMARIA para tiendas de ropa">
+<meta property="og:description" content="Tu clienta se lleva tu marca en el celular. Programa Tiendas Aliadas.">
+<meta property="og:image" content="t-impulso.jpg">
+<meta name="theme-color" content="#16211B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g0:#0F1712;--g1:#16211B;--g2:#24382C;--camel:#B98E5F;--camelL:#D2B08A;--beige:#F3EEE6;--ink:#141815;--soft:#5E625D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--beige);color:var(--ink);-webkit-font-smoothing:antialiased}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:radial-gradient(120% 90% at 80% 0%,#2C4434 0%,#16211B 60%,#0C130F 100%);color:var(--beige);padding:26px 0 70px;overflow:hidden;position:relative}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:12px;letter-spacing:.42em;font-weight:600;font-size:15px}
+.mark{width:38px;height:38px;border-radius:50%;border:1px solid var(--camelL);display:grid;place-items:center;font-family:'Cormorant Garamond';font-size:22px;color:var(--camelL);letter-spacing:0}
+.pill{font-size:13px;color:#D7D5CE;border:1px solid rgba(255,255,255,.2);padding:9px 14px;border-radius:999px;text-decoration:none}
+.kick{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--camelL);font-weight:700}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(42px,6.4vw,76px);line-height:1;margin:16px 0 18px}
+h1 em,h2 em{color:var(--camelL);font-style:italic}
+.lead{font-size:18px;line-height:1.6;color:#D7D5CE;max-width:560px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-top:50px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:17px 26px;text-decoration:none;font-size:16px}
+.btn.camel{background:linear-gradient(135deg,#D2B08A,#A67C52);color:#16211B}
+.btn.ghost{border:1px solid rgba(255,255,255,.25);color:var(--beige)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.phone{width:min(330px,80vw);aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 40px 90px -30px rgba(0,0,0,.8),0 0 0 8px #0B0D0C;margin:0 auto;transform:rotate(-3deg)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:70px 0}
+h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.6vw,52px);line-height:1.05;margin:12px 0 14px}
+.sub{color:var(--soft);font-size:17px;line-height:1.6;max-width:640px}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.vid{background:#fff;border-radius:26px;padding:12px;box-shadow:0 24px 50px -30px rgba(0,0,0,.35)}
+.vid video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
+.vid b{display:block;margin:14px 6px 4px;font-size:16px}
+.vid span{display:block;margin:0 6px 8px;color:var(--soft);font-size:14px;line-height:1.4}
+.dark{background:var(--g1);color:var(--beige)}
+.dark .sub{color:#B9BBB4}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.tile{border-radius:22px;padding:22px;background:rgba(255,255,255,.06);border:1px solid rgba(210,176,138,.25)}
+.tile.on{background:linear-gradient(135deg,#24382C,#16211B);border-color:rgba(210,176,138,.6)}
+.tile b{display:block;font-size:16px;margin-bottom:6px}
+.tile span{font-size:14px;color:#B9BBB4;line-height:1.4}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.card{border-radius:28px;padding:32px;background:#fff;box-shadow:0 24px 50px -30px rgba(0,0,0,.3)}
+.card.camel{background:linear-gradient(135deg,#D2B08A,#A67C52);color:#16211B}
+.num{font-family:'Cormorant Garamond',serif;font-size:72px;line-height:1}
+.card p{margin-top:8px;line-height:1.5}
+footer{background:var(--g0);color:#B9BBB4;padding:40px 0;font-size:14px;line-height:1.7}
+footer a{color:var(--camelL)}
+.note{font-size:12px;color:#8E918C;margin-top:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.vids{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.price{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="nav"><div class="logo"><span class="mark">A</span>ARMARIA</div><a class="pill" href="https://wa.me/51948968005?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20programa%20Tiendas%20Aliadas%20de%20ARMARIA">Escríbenos</a></div>
+  <div class="hero">
+   <div>
+    <div class="kick">Programa Tiendas Aliadas</div>
+    <h1>Tu clienta se lleva <em>tu marca</em> en el celular.</h1>
+    <p class="lead">Por cada compra, tu clienta recibe de regalo 1 mes de ARMARIA, el clóset digital hecho en Perú, con tu nombre, tu logo y tu promoción del día dentro de la app. Un regalo que ayuda a decidir la compra y que te pone en su mente cada mañana.</p>
+    <div class="cta"><a class="btn camel" href="https://wa.me/51948968005?text=Hola%2C%20quiero%20reservar%20mi%20distrito%20en%20ARMARIA">Reservar mi distrito</a><a class="btn ghost" href="#videos">Ver los videos</a></div>
+   </div>
+   <div class="phone"><video src="t-impulso.mp4" poster="t-impulso.jpg" controls playsinline preload="metadata"></video></div>
+  </div>
+ </div>
+</header>
+
+<section id="videos">
+ <div class="wrap">
+  <div class="kick" style="color:#9A7347">En menos de un minuto</div>
+  <h2>Mira cómo funciona <em>para tu tienda</em></h2>
+  <p class="sub">Tres videos cortos: por qué el regalo impulsa la compra, todo lo que incluye tu plan y cómo lo entrega tu equipo de caja.</p>
+  <div class="vids">
+   <div class="vid"><video src="t-impulso.mp4" poster="t-impulso.jpg" controls playsinline preload="none"></video><b>El regalo que impulsa la compra</b><span>De cada 100 visitas, más deciden comprar. Ejemplo ilustrativo.</span></div>
+   <div class="vid"><video src="t-duenas.mp4" poster="t-duenas.jpg" controls playsinline preload="none"></video><b>Todo lo que ganas</b><span>Tu marca, tu promoción diaria y clientas nuevas de tu grupo.</span></div>
+   <div class="vid"><video src="t-como.mp4" poster="t-como.jpg" controls playsinline preload="none"></video><b>Cómo funciona en tu caja</b><span>Una frase, un código y listo. Sin esfuerzo para tu equipo.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="kick">Tu plan incluye</div>
+  <h2>Todo listo en <em>5 días hábiles</em></h2>
+  <div class="tiles">
+   <div class="tile on"><b>1 mes de Privé gratis</b><span>Para cada clienta que te compra, como regalo de tu marca.</span></div>
+   <div class="tile on"><b>Clientas ilimitadas</b><span>Un solo precio, sin importar cuántas compren.</span></div>
+   <div class="tile on"><b>Triángulo con tu QR</b><span>Acrílico para tu caja y lista de códigos de un solo uso.</span></div>
+   <div class="tile on"><b>3 a 6 videos con tu marca</b><span>Para tus redes, sin costo adicional.</span></div>
+   <div class="tile"><b>Tu marca en la app</b><span>Tu nombre, tu logo y tu promoción del día.</span></div>
+   <div class="tile"><b>Distrito reservado</b><span>Una sola tienda por rubro en cada distrito.</span></div>
+   <div class="tile"><b>Clientas nuevas</b><span>Te descubren las clientas de 3 tiendas aliadas.</span></div>
+   <div class="tile"><b>Sin permanencia</b><span>Cancelas avisando 15 días antes.</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kick" style="color:#9A7347">Inversión</div>
+  <h2>Menos que un influencer. <em>Todos los días.</em></h2>
+  <div class="price">
+   <div class="card"><div class="num">S/ 299</div><p>al mes, con clientas ilimitadas. Pagas por Yape, Plin o transferencia.</p></div>
+   <div class="card camel"><div class="num">S/ 149</div><p><b>Tu primer mes, solo en diciembre</b>, por lanzamiento.</p></div>
+  </div>
+  <div class="cta"><a class="btn camel" href="https://wa.me/51948968005?text=Hola%2C%20quiero%20reservar%20mi%20distrito%20en%20ARMARIA">Escríbenos por WhatsApp · 948 968 005</a></div>
+  <p class="note">ARMARIA está disponible hoy en Android y muy pronto en iPhone. Los ejemplos de ventas de los videos son ilustrativos.</p>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  ARMARIA · clóset digital hecho en Perú · <a href="mailto:armaria.micloset@gmail.com">armaria.micloset@gmail.com</a> · WhatsApp 948 968 005<br>
+  ¿Recibiste un correo nuestro y no quieres recibir más? Responde con la palabra <b>BAJA</b> o escríbenos a <a href="mailto:armaria.micloset@gmail.com?subject=BAJA">armaria.micloset@gmail.com</a> y no te volveremos a escribir.<br>
+  <a href="./">Descargar la app</a> · <a href="privacidad.html">Privacidad</a>
+ </div>
+</footer>
+</body>
+</html>
